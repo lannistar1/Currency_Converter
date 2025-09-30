@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convert</title>
+    <link rel="stylesheet" href="currency.css">
+</head>
+<body>
+
+    <div class="converter">
+        <h2>Currency Converter</h2>
+        <select >
+            <option>US Dollar (USD)</option>
+            <option>Naira (N)</option>
+            <option>Euro (EUR)</option>
+            <option>Dirham (AED)</option>
+            <option>Pounce (PON)</option>
+        </select>
+        <select >
+            <option>Naira (N)</option>
+            <option>Euro (EUR)</option>
+            <option>Pounce (PON)</option>
+            <option>US Dollar (USD)</option>
+            <option> Dirham (ARD)</option>
+        </select>
+        <input type="number" placeholder="Enter Amount">
+        <button>Convert</button>
+    </div>
+    
+    <br><br><br><br>
+    <button id="printButton">Print</button>
+
+
+
+    <script>
+        document.getElementById("printButton").onclick =
+        function() {
+            window.print();
+        };
+    </script>
+</body>
+</html>
